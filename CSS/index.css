@@ -1,0 +1,33 @@
+@charset "utf-8";
+/* CSS Document */
+body {background-color: #021945}
+#wrapper2 {background-color:white; margin: 0px auto;width:900px;}
+#wrapper  {background-color:white; margin: 0px auto;width:950px;}
+#Logo {float:left;}
+#Icon {float:right;}
+#Navigation {clear:both;word-spacing:20px; border-top: solid black 1px; border-bottom: solid black 1px; border-bottom:solid black 1px;margin: 5px 0px 15px 0px; padding: 15px 0px 15px 0px;}
+#Navigation a {font-family:Arial; font-size:15px; word-spacing:15px;text-decoration-line: none; margin-left: 10px;}
+#Navigation a:Link {color:darkkhaki;}
+#Navigation a:hover {color:#c60;}
+
+#Title {color:#c60;border-bottom:solid black 1px;}
+
+#LeftContent {float:left; width:897px}
+
+#LeftContent p {font-family: Arial; font-size: 12px;margin:10px 0px 10px 0px;}
+
+#LeftContent img {border:solid black 1px; padding: 5px;}
+
+#RightContent 	{float:right; width:270px;}
+#RightContent h2 {color:#C60}
+#RightContent p,h1,h2,h3{font-family:Arial;}
+
+#Footer			 	{clear:both;padding:10px 50px 10px 380px; border-top: solid black 1px}
+
+#ModernRooms 		{float:left; width:250px;background-color:grey; margin: 15px auto;border-top:solid darkblue 12px; margin-right: 73px}
+#TraditionalRooms 	{float:left; width:250px;background-color:grey; margin: 15px auto;border-top:solid darkblue 12px; margin-right: 73px}
+#ContemporaryRooms 	{float:left; width:253px;background-color:grey; margin: 15px auto;border-top:solid darkblue 12px;}
+
+#ModernRooms h5 	  {color:red}
+#TraditionalRooms h5  {color:green}
+#ContemporaryRooms h5 {color:blue}
